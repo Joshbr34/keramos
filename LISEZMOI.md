@@ -20,7 +20,7 @@ Une première partie guidée t’explique le jeu en jouant. En français et en a
 
 ## Installer (Android 8 ou plus récent)
 
-1. Sur ton téléphone, télécharge le fichier `.apk` de la [dernière version](../../releases/latest).
+1. Sur ton téléphone, télécharge [Keramos-0.3.0.apk](https://github.com/Joshbr34/keramos/raw/main/Keramos-0.3.0.apk) (6,5 Mo).
 2. Ouvre-le. Android demande l’autorisation d’installer des applis depuis ton navigateur : accepte, puis reviens en arrière.
 3. Touche **Installer**. Si Play Protect prévient qu’il ne connaît pas l’appli, c’est normal pour un jeu hors du Play Store.
 
