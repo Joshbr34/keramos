@@ -30,7 +30,7 @@ New versions install over the old one and keep your progress. Uninstalling the g
 
 ## Feedback wanted
 
-This is a test version. Tell me in the [issues](../../issues): your phone, the round you reached, how long the run took, and anything that felt unclear, unfair or too easy.
+This is a test version. Tell me in the [issues](https://github.com/Joshbr34/keramos/issues): your phone, the round you reached, how long the run took, and anything that felt unclear, unfair or too easy.
 
 ## Credits
 

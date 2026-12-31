@@ -30,7 +30,7 @@ Les nouvelles versions s’installent par-dessus et gardent ta progression. Dés
 
 ## Ton avis compte
 
-C’est une version de test. Dis-moi dans les [tickets](../../issues) : ton téléphone, la manche atteinte, la durée de la partie, et ce qui t’a paru flou, injuste ou trop facile.
+C’est une version de test. Dis-moi dans les [tickets](https://github.com/Joshbr34/keramos/issues) : ton téléphone, la manche atteinte, la durée de la partie, et ce qui t’a paru flou, injuste ou trop facile.
 
 ## Crédits
 
