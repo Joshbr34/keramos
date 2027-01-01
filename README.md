@@ -22,7 +22,7 @@ A short guided first game shows you the ropes. In English and French. No ads and
 
 ## Install (Android 8 or later)
 
-1. On your phone, download [Keramos-0.4.0.apk](https://github.com/Joshbr34/keramos/raw/main/Keramos-0.4.0.apk) (6.5 MB).
+1. On your phone, download [Keramos-0.5.0.apk](https://github.com/Joshbr34/keramos/raw/main/Keramos-0.5.0.apk) (6.5 MB).
 2. Open it. Android asks for permission to install apps from your browser: allow it, then go back.
 3. Tap **Install**. If Play Protect warns that it does not know the app, that is expected for a game outside the Play Store.
 
@@ -32,7 +32,7 @@ New versions install over the old one and keep your progress. Uninstalling the g
 
 ## Feedback wanted
 
-This is a test version. Tell me in the [issues](https://github.com/Joshbr34/keramos/issues): your phone, the round you reached, how long the run took, and anything that felt unclear, unfair or too easy.
+This is a test version. Tell me in the [issues](https://github.com/Joshbr34/keramos/issues): your phone, the round you reached, how long the run took, and anything that felt unclear, unfair or too easy. The **Copy my run** button on the last screen gives you a summary to paste.
 
 ## Credits
 
