@@ -4,6 +4,8 @@
 
 *[Lire en français](LISEZMOI.md)*
 
+**[▶ Play in your browser on itch.io](https://joshbr34.itch.io/keramos)**, on a phone or a computer, or [install the Android app](#install-android-8-or-later).
+
 <p>
 <img src="captures/1-accueil-en.jpg" width="24%" alt="Title screen: two hands holding a painted vase">
 <img src="captures/2-manche-en.jpg" width="24%" alt="A round in progress on the 8 by 8 board">
@@ -16,7 +18,7 @@ Drop pieces on an 8×8 board. Fill rows and columns to clear them.
 - **Odyssey:** 15 rounds and five bosses. Start with 12 pieces from two gods, then shape your deck: relics, fusions, offerings, vases to smash. Clear enough tiles of one god at once to awaken their power.
 - **Classic:** endless, three pieces at a time, just you and your high score.
 
-A short guided first game shows you the ropes. In English and French. Works offline, with no ads and no account. The app does not ask for internet access.
+A short guided first game shows you the ropes. In English and French. No ads and no account. The Android app works offline and does not ask for internet access. The app and the web version keep separate saves.
 
 ## Install (Android 8 or later)
 
